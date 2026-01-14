@@ -19,7 +19,7 @@ $conn->close();
 ?>
 <div class="container">
     <section class="section">
-        <h2 class="section-title">Каталог товаров</h2>
+        <h2 class="section-title">Каталог диванов</h2>
         
         <div class="view-mode-toggle">
             <button class="<?php echo $viewMode === 'grid' ? 'active' : ''; ?>" onclick="changeViewMode('grid')">Сетка</button>

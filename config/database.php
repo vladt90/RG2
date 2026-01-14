@@ -6,8 +6,8 @@ if (session_status() === PHP_SESSION_NONE) {
 
 // Конфигурация базы данных
 define('DB_HOST', 'localhost');
-define('DB_USER', 'd99363w9_shop');
-define('DB_PASS', 'Myshop2026');
+define('DB_USER', 'root');
+define('DB_PASS', '');
 define('DB_NAME', 'd99363w9_shop');
 
 // Подключение к базе данных

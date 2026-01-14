@@ -40,8 +40,8 @@ $conn->close();
         <?php else: ?>
             <div class="slide active">
                 <div class="slide-fallback">
-                    <h2>Добро пожаловать в TechStore!</h2>
-                    <p>Лучшая электроника по выгодным ценам</p>
+                    <h2>Добро пожаловать в SofaLine!</h2>
+                    <p>Комфортные диваны для дома и офиса</p>
                 </div>
             </div>
         <?php endif; ?>
@@ -58,15 +58,15 @@ $conn->close();
     <section class="section">
         <h2 class="section-title">О нашем магазине</h2>
         <p class="section-text">
-            Добро пожаловать в TechStore - ведущий интернет-магазин электроники! Мы предлагаем широкий ассортимент 
-            качественной техники от проверенных производителей. У нас вы найдете смартфоны, ноутбуки, планшеты, 
-            наушники и многое другое. Мы гарантируем оригинальность товаров, быструю доставку и отличный сервис.
+            SofaLine — магазин диванов, где уют и стиль идут вместе. Подбираем модели для гостиной, кухни и офиса:
+            от компактных прямых диванов до просторных угловых и модульных решений. Поможем выбрать ткань, цвет и
+            размеры под ваш интерьер.
         </p>
     </section>
 
     <!-- Популярные товары -->
     <section class="section">
-        <h2 class="section-title">Популярные товары</h2>
+        <h2 class="section-title">Популярные диваны</h2>
         <div class="products-grid">
             <?php foreach ($products as $product): ?>
                 <div class="product-card" onclick="window.location.href='product.php?id=<?php echo $product['id']; ?>'">
@@ -91,24 +91,54 @@ $conn->close();
         <h2 class="section-title">Почему выбирают нас?</h2>
         <div class="features-grid">
             <div class="feature-item">
-                <div class="feature-icon">✅</div>
-                <h3>Гарантия качества</h3>
-                <p>Все товары оригинальные с официальной гарантией</p>
+                <div class="feature-icon">🛋️</div>
+                <h3>Комфорт и качество</h3>
+                <p>Надежные каркасы и приятные материалы обивки</p>
             </div>
             <div class="feature-item">
                 <div class="feature-icon">🚚</div>
-                <h3>Быстрая доставка</h3>
-                <p>Доставка по всей России в течение 1-3 дней</p>
+                <h3>Доставка и подъем</h3>
+                <p>Привезем и поднимем диван в удобное время</p>
             </div>
             <div class="feature-item">
-                <div class="feature-icon">💰</div>
-                <h3>Лучшие цены</h3>
-                <p>Конкурентные цены и регулярные акции</p>
+                <div class="feature-icon">🧵</div>
+                <h3>Большой выбор тканей</h3>
+                <p>Подберем фактуру и цвет под ваш интерьер</p>
             </div>
             <div class="feature-item">
-                <div class="feature-icon">🎧</div>
-                <h3>Поддержка 24/7</h3>
-                <p>Круглосуточная поддержка клиентов</p>
+                <div class="feature-icon">🛠️</div>
+                <h3>Сборка и гарантия</h3>
+                <p>Соберем и проверим на месте, дадим гарантию</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Как выбрать диван -->
+    <section class="section">
+        <h2 class="section-title">Как выбрать диван</h2>
+        <p class="section-text">
+            Мы собрали краткие советы, которые помогут подобрать диван по размеру, назначению и стилю интерьера.
+        </p>
+        <div class="features-grid">
+            <div class="feature-item">
+                <div class="feature-icon">📏</div>
+                <h3>Размер и планировка</h3>
+                <p>Измерьте пространство и оставьте проходы не менее 60–80 см.</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">🧩</div>
+                <h3>Механизм</h3>
+                <p>Для сна подойдёт «еврокнижка» или «тик‑так», для гостей — компактные варианты.</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">🧵</div>
+                <h3>Ткань и уход</h3>
+                <p>Для семьи и питомцев выбирайте износостойкие и легко чистящиеся ткани.</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">🎨</div>
+                <h3>Цвет и стиль</h3>
+                <p>Нейтральные оттенки универсальны, акцентные — добавляют характер интерьеру.</p>
             </div>
         </div>
     </section>

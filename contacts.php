@@ -39,18 +39,18 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_SESSION['user_id'])) {
             <div class="contacts-info">
                 <h3>Свяжитесь с нами</h3>
                 <div class="contact-item">
-                    <strong>📧 Email:</strong> info@techstore.ru
+                    <strong>📧 Email:</strong> info@sofaline.ru
                 </div>
                 <div class="contact-item">
-                    <strong>📞 Телефон:</strong> +7 (495) 123-45-67
+                    <strong>📞 Телефон:</strong> +7 (495) 210-45-67
                 </div>
                 <div class="contact-item">
-                    <strong>📍 Адрес:</strong> г. Москва, ул. Техническая, д. 10
+                    <strong>📍 Адрес:</strong> г. Москва, ул. Уютная, д. 12
                 </div>
                 
                 <h3 style="margin-top: 30px;">Режим работы:</h3>
-                <p>Понедельник - Пятница: 9:00 - 21:00</p>
-                <p>Суббота - Воскресенье: 10:00 - 20:00</p>
+                <p>Понедельник - Пятница: 10:00 - 20:00</p>
+                <p>Суббота - Воскресенье: 11:00 - 19:00</p>
             </div>
             
             <div class="contacts-form">

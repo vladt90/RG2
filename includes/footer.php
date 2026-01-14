@@ -4,13 +4,13 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <h3>О магазине</h3>
-                    <p>TechStore - ваш надежный партнер в мире электроники. Мы предлагаем только качественную технику от ведущих производителей.</p>
+                    <p>Слипи-слипи — магазин уютных диванов для дома и отдыха. Поможем подобрать модель под ваш интерьер.</p>
                 </div>
                 <div class="footer-section">
                     <h3>Контакты</h3>
-                    <p>📧 Email: info@techstore.ru</p>
-                    <p>📞 Телефон: +7 (495) 123-45-67</p>
-                    <p>📍 Адрес: г. Москва, ул. Техническая, д. 10</p>
+                    <p>📧 Email: hello@sleepy-sleepy.ru</p>
+                    <p>📞 Телефон: +7 (495) 310-45-67</p>
+                    <p>📍 Адрес: г. Москва, ул. Лавандовая, д. 7</p>
                 </div>
                 <div class="footer-section">
                     <h3>Режим работы</h3>
@@ -19,7 +19,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; <?php echo date('Y'); ?> TechStore. Все права защищены.</p>
+                <p>&copy; <?php echo date('Y'); ?> Слипи-слипи. Все права защищены.</p>
             </div>
         </div>
     </footer>

@@ -8,7 +8,7 @@ $username = isset($_SESSION['username']) ? $_SESSION['username'] : '';
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo isset($pageTitle) ? $pageTitle . ' - ' : ''; ?>Магазин Электроники</title>
+    <title><?php echo isset($pageTitle) ? $pageTitle . ' - ' : ''; ?>Слипи-слипи</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -16,7 +16,7 @@ $username = isset($_SESSION['username']) ? $_SESSION['username'] : '';
         <div class="container">
             <nav class="navbar">
                 <div class="logo">
-                    <a href="index.php">🛍️ TechStore</a>
+                    <a href="index.php">🛋️ Слипи-слипи</a>
                 </div>
                 <ul class="nav-menu">
                     <li><a href="index.php">Главная</a></li>
